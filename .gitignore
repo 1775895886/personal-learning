@@ -1,0 +1,23 @@
+# 外部克隆的开源仓库（默认不提交到自己的主仓库，避免仓库体积过大）
+# 如果你决定使用 git submodule 管理，可按需调整此项
+external_repos/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# C / C++ 编译产物
+*.exe
+*.out
+*.o
+*.obj
+build/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
