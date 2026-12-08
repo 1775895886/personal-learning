@@ -4,6 +4,15 @@
 
 ---
 
+## 00. 编程与工具基础（纯小白打底）
+- [ ] Python 核心容器与控制流（`list` / `dict` / `set` / `tuple`、切片、推导式、`learn-python3` 闯关）
+- [ ] 函数、作用域、模块化导入与虚拟环境（`venv` / `pip` 依赖管理）
+- [ ] 文件读写（TXT / CSV / JSON）与异常处理（`try / except`）
+- [ ] Python 面向对象入门（类、实例、`__init__` 与常用魔术方法）
+- [ ] NumPy & Matplotlib 基础（数组创建、切片索引、广播机制与基础画图，`numpy-100` 前 30 题）
+- [ ] 代码调试基本功（读懂 Traceback 报错、VS Code 打断点单步调试）
+- [ ] 终端命令行与 Git 日常操作（`cd`/`ls`、`status`/`add`/`commit`/`push`/`branch`）
+
 ## 01. 高等数学 & 线性代数
 - [ ] 函数、极限与连续（用 Python 画收敛过程）
 - [ ] 导数、微分与切线近似（用 Python 画切线与梯度下降）

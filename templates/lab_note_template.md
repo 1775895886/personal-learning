@@ -7,7 +7,7 @@
 # [标题：例如《用 CircuitJS 观察 RC 充放电曲线，顺便搞懂一阶微分方程》]
 
 - **日期**：YYYY-MM-DD
-- **所属模块**：`01-math` / `02-c-cpp` / `03-circuits` / `04-dsp` / `05-web` / `06-sec`
+- **所属模块**：`00-basics` / `01-math` / `02-c-cpp` / `03-circuits` / `04-dsp` / `05-web` / `06-sec`
 - **参考项目/链接**：
 
 ---

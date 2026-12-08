@@ -8,7 +8,7 @@
 #>
 
 param(
-    [string[]]$Modules = @("math", "c", "dsp", "hardware", "web", "sec"),
+    [string[]]$Modules = @("basics", "math", "c", "dsp", "hardware", "web", "sec"),
     [switch]$UseSubmodule
 )
 
@@ -17,11 +17,19 @@ $RepoRoot = Split-Path -Parent $PSScriptRoot
 $TargetRoot = Join-Path $RepoRoot "external_repos"
 
 $Catalog = @{
+    basics = @(
+        @{ Name = "learn-python3";                 Url = "https://github.com/jerry-git/learn-python3.git" }
+        @{ Name = "Book1_Python-For-Beginners";    Url = "https://github.com/Visualize-ML/Book1_Python-For-Beginners.git" }
+        @{ Name = "Python-100-Days";               Url = "https://github.com/jackfrued/Python-100-Days.git" }
+        @{ Name = "numpy-100";                     Url = "https://github.com/rougier/numpy-100.git" }
+        @{ Name = "missing-semester-cn";           Url = "https://github.com/missing-semester-cn/missing-semester-cn.github.io.git" }
+    )
     math = @(
         @{ Name = "Book3_Elements-of-Mathematics"; Url = "https://github.com/Visualize-ML/Book3_Elements-of-Mathematics.git" }
         @{ Name = "Book4_Power-of-Matrix";         Url = "https://github.com/Visualize-ML/Book4_Power-of-Matrix.git" }
     )
     c = @(
+        @{ Name = "clang-tutorial";                Url = "https://github.com/wangdoc/clang-tutorial.git" }
         @{ Name = "kilo-tutorial";                 Url = "https://github.com/snaptoken/kilo-tutorial.git" }
         @{ Name = "hello-algo";                    Url = "https://github.com/krahets/hello-algo.git" }
     )
@@ -48,7 +56,7 @@ Push-Location $RepoRoot
 try {
     foreach ($mod in $Modules) {
         if (-not $Catalog.ContainsKey($mod)) {
-            Write-Warning "未知模块: $mod（可选: math, c, dsp, hardware, web, sec）"
+            Write-Warning "未知模块: $mod（可选: basics, math, c, dsp, hardware, web, sec）"
             continue
         }
         $modDir = Join-Path $TargetRoot $mod
