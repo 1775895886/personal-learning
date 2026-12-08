@@ -11,6 +11,7 @@
 ```text
 med-eng-lab/
 ├── README.md                    # 总览与开源项目索引（本文件）
+├── ROADMAP_2027.md              # 2026.12 — 2027.12 分阶段时间规划与日常用法
 ├── 14_DAY_SPRINT.md             # 未来 14 天启动打卡表
 ├── KNOWLEDGE_MAP.md             # 理论拼图清单（防止实操碎片化）
 ├── templates/
